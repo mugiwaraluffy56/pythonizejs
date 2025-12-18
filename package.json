@@ -1,0 +1,10 @@
+{
+  "name": "pythonizejs",
+  "version": "1.0.0",
+  "description": "Python-style built-in functions for JavaScript",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "keywords": ["python", "javascript", "utils", "stdlib", "builtins"],
+  "author": "Puneeth Aditya",
+  "license": "MIT"
+}
