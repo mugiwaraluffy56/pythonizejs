@@ -1,21 +1,42 @@
-# @mugiwaraluffy56/myutils
+# pythonizejs
 
-![npm version](https://img.shields.io/npm/v/@mugiwaraluffy56/myutils?style=flat-square)
-![License](https://img.shields.io/npm/l/@mugiwaraluffy56/myutils?style=flat-square)
-![Downloads](https://img.shields.io/npm/dm/@mugiwaraluffy56/myutils?style=flat-square)
+![npm version](https://img.shields.io/npm/v/pythonizejs?style=flat-square)
+![License](https://img.shields.io/npm/l/pythonizejs?style=flat-square)
+![Downloads](https://img.shields.io/npm/dm/pythonizejs?style=flat-square)
+![Bundle Size](https://img.shields.io/bundlephobia/min/pythonizejs?style=flat-square)
 
-> A comprehensive, lightweight, and modern JavaScript utility library designed to simplify your daily coding tasks.
+> A comprehensive, lightweight, and modern JavaScript utility library designed to bring Python-like simplicity to your daily coding tasks.
 
-**myutils** brings the simplicity of Python-like syntax and the power of functional programming to JavaScript. Whether you need robust math operations, string manipulation, array helpers, or type checking, this package has you covered.
+**pythonizejs** brings the simplicity of Python-like syntax and the power of functional programming to JavaScript. Whether you need robust math operations, string manipulation, array helpers, or type checking, this package has you covered.
 
----
+## ✨ Features
+
+-   **Zero Dependencies**: Lightweight and fast.
+-   **Tree Shakeable**: Import only what you need.
+-   **Python-like Syntax**: Familiar functions like `println`, `range`, `len`.
+-   **Functional**: Helpers for arrays and collections.
+-   **Type Safe**: Robust type checking utilities.
+
+## 📋 Table of Contents
+
+-   [Installation](#-installation)
+-   [Usage](#-usage)
+-   [API Reference](#-api-reference)
+    -   [Core Utilities](#-core-utilities)
+    -   [Math Helpers](#-math-helpers)
+    -   [String Manipulation](#-string-manipulation)
+    -   [Array & Collection Utilities](#-array--collection-utilities)
+    -   [Type Checking](#-type-checking)
+    -   [Control Flow](#-control-flow)
+-   [Contributing](#-contributing)
+-   [License](#-license)
 
 ## 📦 Installation
 
 Install the package via npm:
 
 ```bash
-npm install @mugiwaraluffy56/myutils
+npm install pythonizejs
 ```
 
 ## 🚀 Usage
@@ -23,7 +44,7 @@ npm install @mugiwaraluffy56/myutils
 This package is an **ES Module**. You can import specific functions as needed to keep your bundle size small.
 
 ```javascript
-import { println, range, sum, isPalindrome } from '@mugiwaraluffy56/myutils';
+import { println, range, sum, isPalindrome } from 'pythonizejs';
 
 // Python-like print
 println("Hello, World!");
@@ -51,6 +72,7 @@ const isPal = isPalindrome("racecar"); // true
 | `int(n)` | Parses a string to an integer. | `int("12.5")` // 12 |
 | `input(msg)` | Prompts the user for input (Browser only). | `const name = input("Name?")` |
 | `sleep(ms)` | Pauses execution for a given time (Promise-based). | `await sleep(1000)` |
+| `now()` | Returns the current timestamp (Date.now()). | `const ts = now()` |
 | `timer(fn)` | Measures the execution time of a function. | `const ms = timer(() => doWork())` |
 
 ### 🔢 Math Helpers
